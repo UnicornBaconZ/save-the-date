@@ -1,0 +1,8 @@
+/* Design 3 — keyframes are prefixed d3-. */
+
+@keyframes d3-drip {
+  0% { transform: scaleY(0); transform-origin: top; }
+  50% { transform: scaleY(1); transform-origin: top; }
+  51% { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}

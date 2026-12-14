@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-shippori: var(--font-shippori);
+  --font-brush: var(--font-brush);
+  --font-zen: var(--font-zen);
+  --font-cormorant: var(--font-cormorant);
+  --font-dmsans: var(--font-dmsans);
+  --font-italiana: var(--font-italiana);
+  --font-bodoni: var(--font-bodoni);
+  --font-oldmincho: var(--font-oldmincho);
+  --font-anton: var(--font-anton);
+  --font-dela: var(--font-dela);
+  --font-maru: var(--font-maru);
+  --font-bebas: var(--font-bebas);
+  --font-rampart: var(--font-rampart);
+  --font-mplus: var(--font-mplus);
+  --font-playfair: var(--font-playfair);
+  --font-klee: var(--font-klee);
+
+  /* Design 1 — sumi ink, washi, vermilion, ember */
+  --color-sumi: #09080a;
+  --color-sumi-2: #141114;
+  --color-washi: #efe6d3;
+  --color-washi-dim: #b9ae9a;
+  --color-shu: #c7362b;
+  --color-shu-deep: #7d1a17;
+  --color-ember: #ff8a3d;
+  --color-mizu: #4d9be0;
+  --color-kin: #c9a45c;
+  --color-ichimatsu: #1d5e48;
+
+  /* Design 2 — wisteria */
+  --color-wisteria: #9b72cf;
+  --color-lavender: #c8a2c8;
+  --color-violet: #4b306a;
+  --color-lilac: #e9ddf5;
+  --color-plum: #24162f;
+  --color-plum-deep: #160d1e;
+  --color-ivory: #fff9f0;
+  --color-gold: #d8be88;
+  --color-blush: #e8c7dc;
+
+  /* Design 3 — sumi-e on washi */
+  --color-paper: #f3ede1;
+  --color-paper-deep: #e6dccb;
+  --color-ink: #121010;
+  --color-ink-soft: #4a4440;
+  --color-vermilion: #c8372d;
+  --color-leaf: #b8924a;
+  --color-mizu3: #2f7fc4;
+  --color-hi3: #d8452b;
+
+  /* Design 4 — manga */
+  --color-manga-paper: #fbfaf6;
+  --color-manga-ink: #0d0d0d;
+  --color-manga-red: #d7261e;
+
+  /* Design 5 — tankōbon */
+  --color-desk: #17181c;
+  --color-page: #fbf9f3;
+
+  /* Design 6 — shōjo */
+  --color-sj-paper: #fdf8f6;
+  --color-sj-ink: #2b2230;
+  --color-sj-rose: #e48aa6;
+  --color-sj-blush: #f7d9e2;
+  --color-sj-lilac: #b79ad6;
+  --color-sj-gold: #c9a35b;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Only on <html>: it propagates to the viewport, so position: sticky keeps working. */
+html {
+  overflow-x: hidden;
+}
+
+body {
+  background: #09080a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(199, 54, 43, 0.55);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,47 @@
+/* Design 1 — keyframes are prefixed d1- so they never collide with design 2. */
+
+@keyframes d1-drift {
+  from { transform: translateX(-3%); }
+  to { transform: translateX(3%); }
+}
+
+@keyframes d1-cue {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(200%); }
+}
+
+@keyframes d1-flap {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(-0.55); }
+}
+
+@keyframes d1-sway {
+  0%, 100% { transform: rotate(-2.2deg); }
+  50% { transform: rotate(2.2deg); }
+}
+
+@keyframes d1-flicker {
+  0%, 100% { opacity: 0.85; }
+  40% { opacity: 1; }
+  60% { opacity: 0.75; }
+  80% { opacity: 0.95; }
+}
+
+/* The moon sits exactly behind the 結 glyph, whose size is fluid. */
+.d1-moon {
+  --F: min(56vw, 38svh);
+  width: calc(var(--F) * 1.16);
+  left: calc(20px + var(--F) / 2);
+  top: calc(14svh + var(--F) * 0.43);
+  translate: -50% -50%;
+}
+@media (min-width: 640px) {
+  .d1-moon { left: calc(40px + var(--F) / 2); }
+}
+@media (min-width: 768px) {
+  .d1-moon {
+    --F: clamp(9rem, min(62svh, 38vw), 34rem);
+    left: calc(max(0px, (100vw - 1500px) / 2) + 40px + var(--F) / 2);
+    top: calc(50% - 6svh);
+  }
+}

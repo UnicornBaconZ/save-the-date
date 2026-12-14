@@ -1,0 +1,31 @@
+/* Design 2 — keyframes are prefixed d2- so they never collide with design 1. */
+
+@keyframes d2-sway {
+  0%, 100% { transform: rotate(calc(var(--amp, 2deg) * -1)); }
+  50% { transform: rotate(var(--amp, 2deg)); }
+}
+
+@keyframes d2-beam {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.85; }
+}
+
+@keyframes d2-glow {
+  0%, 100% { opacity: 0.75; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes d2-mist {
+  from { transform: translateX(-6%); }
+  to { transform: translateX(10%); }
+}
+
+@keyframes d2-shimmer {
+  0%, 100% { opacity: 0.3; transform: translateX(0); }
+  50% { opacity: 1; transform: translateX(6px); }
+}
+
+@keyframes d2-cue {
+  0%, 100% { transform: scaleY(0.4); transform-origin: top; opacity: 0.4; }
+  50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+}

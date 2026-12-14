@@ -1,0 +1,16 @@
+/* Shared by the manga designs (4, 5, 6). Keyframes are prefixed mg-. */
+
+@keyframes mg-flap {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.22); }
+}
+
+@keyframes mg-twinkle {
+  0%, 100% { opacity: 0.15; transform: scale(0.6) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1) rotate(45deg); }
+}
+
+@keyframes mg-flutter {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.25); }
+}
