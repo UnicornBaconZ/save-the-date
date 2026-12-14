@@ -242,10 +242,11 @@ export function Chapter() {
       </motion.div>
 
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-6 sm:gap-4">
-        <Panel className="h-[46svh] min-h-[320px] sm:col-span-4">
+        {/* Right to left: the crow (read first) sits on the right, the shock on the left. */}
+        <Panel className="h-[46svh] min-h-[320px] sm:col-span-4 sm:col-start-3 sm:row-start-1">
           <CrowPanel />
         </Panel>
-        <Panel className="h-[46svh] min-h-[320px] sm:col-span-2" dark delay={0.12}>
+        <Panel className="h-[46svh] min-h-[320px] sm:col-span-2 sm:col-start-1 sm:row-start-1" dark delay={0.12}>
           <ShockPanel />
         </Panel>
 
