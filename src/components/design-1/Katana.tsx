@@ -3,7 +3,8 @@
 import { motion, useReducedMotion } from "motion/react";
 
 // Upper (mune) and lower (ha) edges of a gently curved blade, tip at the right.
-const BLADE = "M268 23 Q640 17 978 5 L1000 7 Q992 14 978 17 Q640 33 268 37 Z";
+// Spine (mune) runs straight to the point; the edge sweeps up to meet it (kissaki).
+const BLADE = "M268 23 Q640 17 1000 4 Q994 14 952 18 Q640 33 268 37 Z";
 const HAMON =
   "M290 33 q14 -4 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 -1 t28 0 t28 -1 t28 0 t28 -1 t28 0 t28 -1 t28 -1 t28 -1 t28 -1 t28 -1 t28 -1 t28 -1 t28 -1 t26 -1 t24 -1";
 

@@ -8,7 +8,8 @@ import { motion, type MotionValue } from "motion/react";
  * `colour` (0→1) floods the steel with the wielder's colour from the
  * habaki to the tip — the moment a Nichirin blade first changes hue.
  */
-const BLADE = "M246 33 Q620 27 972 13 L1000 16 Q990 25 972 28 Q620 47 246 47 Z";
+// Spine (mune) runs straight to the point; the edge sweeps up to meet it (kissaki).
+const BLADE = "M246 33 Q620 27 1000 11 Q993 23 950 29 Q620 47 246 47 Z";
 const HAMON =
   "M262 44 q12 -5 24 0 t24 0 t24 -1 t24 0 t24 -1 t24 0 t24 -1 t24 0 t24 -1 t24 -1 t24 -1 t24 -1 t24 -1 t24 -1 t24 -2 t24 -1 t24 -2 t24 -1 t24 -2 t24 -1 t24 -2 t24 -2 t24 -2 t24 -2 t24 -2 t24 -2 t22 -2";
 

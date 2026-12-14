@@ -106,7 +106,8 @@ export function Crow({ className, flap = true }: { className?: string; flap?: bo
 
 /* ── Line-art katana (viewBox 1000×80, tip right) ────────────────────── */
 
-export const KATANA_BLADE = "M262 31 Q630 25 976 11 L1000 14 Q990 23 976 26 Q630 45 262 47 Z";
+// Spine (mune) runs straight to the point; the edge sweeps up to meet it (kissaki).
+export const KATANA_BLADE = "M262 31 Q630 25 1000 9 Q993 21 948 28 Q630 45 262 47 Z";
 
 export function MangaBlade({ className }: { className?: string }) {
   return (
@@ -125,6 +126,8 @@ export function MangaBlade({ className }: { className?: string }) {
           stroke="#0d0d0d"
           strokeWidth="1.5"
         />
+        {/* yokote: where the point section begins */}
+        <path d="M948 13 L950 28" stroke="#0d0d0d" strokeWidth="1.6" />
       </g>
       {/* habaki + tsuba */}
       <rect x="250" y="28" width="14" height="22" rx="2" fill="#fff" stroke="#0d0d0d" strokeWidth="2.5" />

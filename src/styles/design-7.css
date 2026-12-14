@@ -37,3 +37,11 @@
 @keyframes d7-spin {
   to { transform: rotate(360deg); }
 }
+
+/* Petals drifting down the margins. */
+@keyframes d7-fall {
+  0% { transform: translate(0, -5vh) rotate(0deg); opacity: 0; }
+  8% { opacity: 0.9; }
+  92% { opacity: 0.9; }
+  100% { transform: translate(var(--drift, 20px), 105vh) rotate(540deg); opacity: 0; }
+}

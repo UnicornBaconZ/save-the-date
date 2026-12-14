@@ -9,7 +9,8 @@ import { motion } from "motion/react";
  * the rest sits in the saya.
  */
 
-export const BLADE = "M262 31 Q630 25 976 11 L1000 14 Q990 23 976 26 Q630 45 262 47 Z";
+// Spine (mune) runs straight to the point; the edge sweeps up to meet it (kissaki).
+export const BLADE = "M262 31 Q630 25 1000 9 Q993 21 948 28 Q630 45 262 47 Z";
 const HAMON =
   "M280 41 q14 -5 28 0 t28 0 t28 -1 t28 0 t28 -1 t28 0 t28 -1 t28 -1 t28 -1 t28 -1 t28 -1 t28 -2 t28 -1 t28 -2 t28 -1 t28 -2 t28 -2 t28 -2 t28 -2 t28 -2 t28 -2 t28 -2 t28 -2 t20 -2";
 
@@ -46,7 +47,9 @@ export function Blade({
       <g clipPath={`url(#${id}-steel)`}>
         <rect x="262" y="38" width="740" height="20" fill="url(#mg-tone)" />
         <path d={HAMON} fill="none" stroke="#0d0d0d" strokeWidth="1.5" />
-        <path d="M268 34 Q630 28 972 15" fill="none" stroke="#0d0d0d" strokeWidth="0.8" opacity="0.6" />
+        <path d="M268 34 Q630 28 948 16" fill="none" stroke="#0d0d0d" strokeWidth="0.8" opacity="0.6" />
+        {/* yokote: where the point section begins */}
+        <path d="M948 13 L950 28" stroke="#0d0d0d" strokeWidth="1.4" />
         {glint && (
           <motion.g
             initial={{ x: -160 }}
