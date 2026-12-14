@@ -51,7 +51,7 @@ function Panel({
 
 function Bubble({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   return (
-    <div className={`relative rounded-[50%] border-[3px] border-manga-ink bg-white px-6 py-5 text-center font-[family-name:var(--font-maru)] font-black leading-tight text-manga-ink sm:px-9 sm:py-7 ${className}`}>
+    <div className={`relative rounded-[50%] border-[3px] border-manga-ink bg-white px-5 py-3.5 text-center font-[family-name:var(--font-maru)] font-black leading-tight text-manga-ink sm:px-9 sm:py-7 ${className}`}>
       {children}
       <svg viewBox="0 0 40 40" className="absolute -bottom-7 right-[18%] h-9 w-9" aria-hidden>
         <path d="M4 0 L36 38 L22 0 Z" fill="#fff" stroke="#0d0d0d" strokeWidth="3" strokeLinejoin="round" />
@@ -85,7 +85,7 @@ function CrowPanel() {
       </svg>
 
       <motion.div
-        className="absolute right-[6%] top-[24%] w-[52%] sm:w-[44%]"
+        className="absolute right-[4%] top-[46%] w-[54%] sm:right-[6%] sm:top-[24%] sm:w-[44%]"
         initial={{ x: "90%", y: "-40%", rotate: -14 }}
         animate={inView ? { x: ["90%", "-6%", "0%"], y: ["-40%", "8%", "0%"], rotate: [-14, 6, 0] } : undefined}
         transition={{ duration: 1.05, times: [0, 0.75, 1], ease: ["easeOut", "easeInOut"] }}
@@ -106,14 +106,14 @@ function CrowPanel() {
       </motion.span>
 
       <motion.div
-        className="absolute left-[5%] top-[7%] max-w-[60%] origin-bottom-right"
+        className="absolute left-[5%] top-[5%] max-w-[78%] origin-bottom-right sm:top-[7%] sm:max-w-[60%]"
         initial={{ scale: 0.4, opacity: 0 }}
         animate={cawing ? { scale: 1, opacity: 1 } : undefined}
         transition={{ duration: 0.32, ease: POP }}
       >
         <Bubble>
           <span className="block whitespace-nowrap text-lg sm:text-3xl">カァー！カァー！</span>
-          <span className="mt-1 block text-sm sm:text-lg">CAW! CAW! URGENT NEWS!</span>
+          <span className="mt-1 block whitespace-nowrap text-xs sm:text-lg">CAW! CAW! URGENT NEWS!</span>
         </Bubble>
       </motion.div>
     </div>

@@ -1,18 +1,10 @@
 # Tetiana & Zarin — Save the Date
 
-Seven independent design directions, built with Next.js (App Router), TypeScript (strict), Tailwind CSS v4 and Motion for React.
+Built with Next.js (App Router), TypeScript (strict), Tailwind CSS v4 and Motion for React.
 
-| Route | Design |
-| --- | --- |
-| `/` | **The site** — currently Design 7 (Chapter One — Remastered) |
-| `/designs` | Design review: live previews of all seven designs |
-| `/design-1` | **結 · Demon Slayer: Creative Vision**: ink, steel and ember |
-| `/design-2` | **Wisteria Garden**: a moonlit garden at twilight |
-| `/design-3` | **Two Blades**: sumi-e on washi; scroll to draw, colour and cross two Nichirin blades |
-| `/design-4` | **Chapter One**: a manga chapter with a volume cover, panels and a 斬 slash reveal |
-| `/design-5` | **Tankōbon**: a flippable right-to-left manga volume with 3D page turns |
-| `/design-6` | **Shōjo Romance**: pastel shōjo chapter with a petal-burst cut and a heartbeat countdown |
-| `/design-7` | **Chapter One — Remastered**: Design 4 with a manga crow and reworked sword swing, draw and cut |
+The site has a single route, `/`, which serves **Chapter One — Remastered** (Design 7): a Demon Slayer–style manga chapter behind a press-and-hold breathing gate, on a wisteria colour spread. Every visit, including a refresh, starts at the top with the gate.
+
+Six earlier design directions are kept in `src/components/design-1` … `design-6` (and in git history) but are no longer routed. To bring one back, add an `src/app/<name>/page.tsx` that renders its `Design*Experience`.
 
 ## Run locally
 
@@ -48,13 +40,13 @@ Everything shown on the site comes from [`src/config/wedding.ts`](src/config/wed
 - `date.year` drives the countdown only. Set it to `null` to hide every countdown.
 - `date.time` (optional, `"HH:MM"`) is the countdown target in the visitor's local time. It defaults to midnight.
 - `details` holds label/value pairs (venue, city…) to reveal later. It is empty by default.
-- `showDesignSwitcher` toggles the floating 1 / 2 switcher used during review.
+- `showDesignSwitcher` toggles the floating design switcher (off; the design routes are removed).
 
 ## Structure
 
 ```
 src/
-  app/                 routes (/, /design-1, /design-2)
+  app/                 the single route: / (Design 7)
   config/wedding.ts    central wedding data
   components/shared/   headless Countdown, design switcher, live preview
   components/design-1/ intro gate, hero, crow scroll, musubi knot, hanafuda countdown, haori strip, finale
@@ -69,4 +61,4 @@ src/
 ```
 
 All artwork is original and generated in code (SVG and canvas). It uses no external images and no anime screenshots.
-All designs respect `prefers-reduced-motion`. Add `?preview=1` to a design URL to skip the intros (Design 1's breathing gate, Design 5's STOP page).
+All designs respect `prefers-reduced-motion`; visitors who prefer reduced motion skip the breathing gate.

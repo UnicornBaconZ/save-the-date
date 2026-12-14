@@ -39,7 +39,7 @@ export const wedding: WeddingConfig = {
   subtitle: "Under the wisteria, our forever begins.",
   detailsNote: "More details coming soon.",
   details: [],
-  showDesignSwitcher: true,
+  showDesignSwitcher: false,
 };
 
 const MONTHS = [

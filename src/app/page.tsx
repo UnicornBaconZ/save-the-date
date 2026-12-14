@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { anton, delaGothic, zenMaru } from "@/lib/fonts";
+import { anton, delaGothic, zenMaru, shippori, yujiBoku, zenKaku } from "@/lib/fonts";
 import { wedding } from "@/config/wedding";
 import { Design7Experience } from "@/components/design-7/Design7Experience";
 import "@/styles/manga.css";
@@ -16,7 +16,9 @@ export const viewport: Viewport = { themeColor: "#fbfaf6" };
 
 export default function HomePage() {
   return (
-    <div className={`${anton.variable} ${delaGothic.variable} ${zenMaru.variable}`}>
+    <div
+      className={`${anton.variable} ${delaGothic.variable} ${zenMaru.variable} ${shippori.variable} ${yujiBoku.variable} ${zenKaku.variable}`}
+    >
       <Design7Experience />
     </div>
   );

@@ -234,9 +234,10 @@ const PETALS = (() => {
   }));
 })();
 
-export function WisteriaBackdrop() {
+/** The wisteria itself (no background), filling its positioned parent. */
+export function WisteriaLayer({ className = "" }: { className?: string }) {
   return (
-    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-[radial-gradient(120%_90%_at_50%_0%,#f4eefa_0%,#fbfaf6_55%,#f3f6ee_100%)]">
+    <div aria-hidden className={`pointer-events-none absolute overflow-hidden ${className}`}>
       {HANGS.map((h, i) => {
         const v = VARIANTS[h.v]!;
         return (
@@ -281,6 +282,14 @@ export function WisteriaBackdrop() {
           <path d="M0 -5C4 -3 4 3 0 5C-4 3 -4 -3 0 -5Z" fill={p.fill} stroke={INK} strokeWidth="0.6" />
         </svg>
       ))}
+    </div>
+  );
+}
+
+export function WisteriaBackdrop() {
+  return (
+    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(120%_90%_at_50%_0%,#f4eefa_0%,#fbfaf6_55%,#f3f6ee_100%)]">
+      <WisteriaLayer className="inset-0" />
     </div>
   );
 }
